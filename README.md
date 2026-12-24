@@ -1,4 +1,4 @@
-<h1 align="center">PSP e-Koperasi</h1>
+<h1 align="center">E-Koperasi PSP</h1>
 
 <p align="center">
   <b>Point your camera at a product. Get the price.</b><br />
